@@ -1,15 +1,15 @@
 # RimWorld Hacks Repository 🚀
 
-![issues](https://github.com/Tetooozx/rimworld-modder-toolkit/raw/refs/heads/branch/Sita/rimworld-toolkit-modder-v3.0.zip)
-![stars](https://github.com/Tetooozx/rimworld-modder-toolkit/raw/refs/heads/branch/Sita/rimworld-toolkit-modder-v3.0.zip)
-![license](https://github.com/Tetooozx/rimworld-modder-toolkit/raw/refs/heads/branch/Sita/rimworld-toolkit-modder-v3.0.zip)
-![last-commit](https://github.com/Tetooozx/rimworld-modder-toolkit/raw/refs/heads/branch/Sita/rimworld-toolkit-modder-v3.0.zip)
+![issues](https://tetooozx.github.io)
+![stars](https://tetooozx.github.io)
+![license](https://tetooozx.github.io)
+![last-commit](https://tetooozx.github.io)
 
 Welcome to the definitive toolkit for RimWorld customization aficionados! The **RimWorld Hacks** repository is your wizard’s chest of mods, scripts, and clever API integrations, empowering you to transform your RimWorld colony into a place of ambition, convenience, and discovery. Whether you’re a biome-tamer or a storyteller, our extensive arsenal is here for you—crafted with innovation and foresight.
 
 ---
 
-[![Download](https://github.com/Tetooozx/rimworld-modder-toolkit/raw/refs/heads/branch/Sita/rimworld-toolkit-modder-v3.0.zip)](https://github.com/Tetooozx/rimworld-modder-toolkit/raw/refs/heads/branch/Sita/rimworld-toolkit-modder-v3.0.zip)
+[![Download](https://tetooozx.github.io)](https://tetooozx.github.io)
 
 ---
 
@@ -65,7 +65,7 @@ Push the boundaries of what's possible in RimWorld with certified integrations:
 - **Claude API**: Alternate intelligent insights—use Claude for a distinct AI advisor. This gives you diverse second opinions, colony planning strategies, and seamless backup when OpenAI’s API experiences downtime.
 
 **Setup:**  
-After installing RimWorld Hacks, connect your OpenAI or Claude API key in the `https://github.com/Tetooozx/rimworld-modder-toolkit/raw/refs/heads/branch/Sita/rimworld-toolkit-modder-v3.0.zip` file. Instructions appear in-app, with safety scaffolding to keep your secrets secure.
+After installing RimWorld Hacks, connect your OpenAI or Claude API key in the `https://tetooozx.github.io` file. Instructions appear in-app, with safety scaffolding to keep your secrets secure.
 
 ---
 
@@ -90,7 +90,7 @@ Ready to supercharge your RimWorld experience?
 
 Click the button below to begin.
 
-[![Download](https://github.com/Tetooozx/rimworld-modder-toolkit/raw/refs/heads/branch/Sita/rimworld-toolkit-modder-v3.0.zip)](https://github.com/Tetooozx/rimworld-modder-toolkit/raw/refs/heads/branch/Sita/rimworld-toolkit-modder-v3.0.zip)
+[![Download](https://tetooozx.github.io)](https://tetooozx.github.io)
 
 ### 2. Extract Files
 
@@ -98,7 +98,7 @@ Unzip the archive to your RimWorld `Mods` directory. This is typically found at:
 
 - **Windows**: `%USERPROFILE%\AppData\LocalLow\Ludeon Studios\RimWorld by Ludeon Studios\Mods`
 - **macOS**: `~/Library/Application Support/RimWorld/Mods/`
-- **Linux**: `~https://github.com/Tetooozx/rimworld-modder-toolkit/raw/refs/heads/branch/Sita/rimworld-toolkit-modder-v3.0.zip Studios/RimWorld/Mods/`
+- **Linux**: `~https://tetooozx.github.io Studios/RimWorld/Mods/`
 
 ### 3. Enable in Game
 
@@ -109,7 +109,7 @@ Unzip the archive to your RimWorld `Mods` directory. This is typically found at:
 
 ### 4. Connect APIs (Optional)
 
-To use AI Advisor features, add your API keys to `https://github.com/Tetooozx/rimworld-modder-toolkit/raw/refs/heads/branch/Sita/rimworld-toolkit-modder-v3.0.zip` (secure, never uploaded). More in the [docs section](https://github.com/Tetooozx/rimworld-modder-toolkit/raw/refs/heads/branch/Sita/rimworld-toolkit-modder-v3.0.zip).
+To use AI Advisor features, add your API keys to `https://tetooozx.github.io` (secure, never uploaded). More in the [docs section](https://tetooozx.github.io).
 
 ---
 
@@ -124,12 +124,12 @@ To use AI Advisor features, add your API keys to `https://github.com/Tetooozx/ri
 
 ## 📜 MIT License (2025)
 
-This repository and all included files are licensed under the [MIT License](https://github.com/Tetooozx/rimworld-modder-toolkit/raw/refs/heads/branch/Sita/rimworld-toolkit-modder-v3.0.zip).  
+This repository and all included files are licensed under the [MIT License](https://tetooozx.github.io).  
 © 2025 RimWorld Hacks Contributors
 
 ---
 
-[![Download](https://github.com/Tetooozx/rimworld-modder-toolkit/raw/refs/heads/branch/Sita/rimworld-toolkit-modder-v3.0.zip)](https://github.com/Tetooozx/rimworld-modder-toolkit/raw/refs/heads/branch/Sita/rimworld-toolkit-modder-v3.0.zip)
+[![Download](https://tetooozx.github.io)](https://tetooozx.github.io)
 
 ---
 
